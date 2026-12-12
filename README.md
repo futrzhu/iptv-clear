@@ -26,7 +26,7 @@ https://cdn.jsdelivr.net/gh/futrzhu/iptv-clear@main/live_ipv4_multicast.m3u
 | :---: | :--- | :--- |
 | 电视端 | nTv | [buhanzhe/NativeWasmTv](https://github.com/buhanzhe/NativeWasmTv) |
 | 手机端 | 电视直播TV | [mytv-android/mytv-android](https://github.com/mytv-android/mytv-android) |
-| 电脑端 | 电视直播源筛选 | [yhyhnk/iptv-api](https://github.com/yhyhnk/iptv-api) |
+| 电脑端 | 电视直播源筛选 | [yhyhnk/iptv-api](https://github.com/Guovin/iptv-api) |
 
 ## 频道模板
 
